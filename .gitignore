@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+*.pem
+secrets/
+
+# Node
+node_modules/
+dist/
+*.log
+npm-debug.log*
+
+# Database files (keep schema, ignore data)
+*.db
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+coverage/
